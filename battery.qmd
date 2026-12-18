@@ -26,6 +26,7 @@ rbp_soil <- readRDS("data/rbp_soil.rds")
 
 Dit deel van de website is ter controle van de batterijspanning. Wanneer deze onder de 3600 mV komt, dient de batterij vervangen en opgeladen te worden.
 
+
 ## Deventer: Rijsterborgherpark
 
 ```{r, batterij_rbp, fig.height=8}
